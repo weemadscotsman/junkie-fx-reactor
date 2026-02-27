@@ -1,0 +1,7 @@
+{
+  "name": "Junkie FX Reactor",
+  "description": "A real-time audio-visual FX engine simulating CRT effects, reactive to audio input and game state variables, with an optional Gemini API integration for text analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
